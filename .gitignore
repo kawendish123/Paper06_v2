@@ -1,0 +1,23 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE and OS-local files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local datasets, model weights, and generated experiment outputs
+dataset/
+outputs/
+outputs_*/
+*.pt
+*.pth
+*.onnx
+
+# Accidental pip/download logs
+8.0.0
